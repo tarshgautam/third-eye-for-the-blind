@@ -29,7 +29,7 @@
    vibration motor and lights the obstacle alert LED.
 
 
-IMPORTANT NOTE ❕: Double-check your IR sensor polarity 
+IMPORTANT NOTE ❕: Double-check your IR sensor polarity (if IR is used, instead of UltraSonic Sessors)
 if you ever re-test it on real hardware—standard 
 IR modules output LOW (0) when they detect an obstacle and HIGH (1) when clear, 
 so this code assumes your specific sensors match the original logic you tested on the robot.
