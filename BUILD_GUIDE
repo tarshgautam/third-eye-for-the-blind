@@ -27,3 +27,9 @@
 2. Select your Arduino board and COM port, then click Upload.
 3. Any obstacle within 87 cm triggers the corresponding side's
    vibration motor and lights the obstacle alert LED.
+
+
+IMPORTANT NOTE ❕: Double-check your IR sensor polarity 
+if you ever re-test it on real hardware—standard 
+IR modules output LOW (0) when they detect an obstacle and HIGH (1) when clear, 
+so this code assumes your specific sensors match the original logic you tested on the robot.
