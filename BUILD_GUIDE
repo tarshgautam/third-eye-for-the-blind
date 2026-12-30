@@ -1,0 +1,29 @@
+================================================================
+  THIRD EYE FOR THE BLIND — DUAL HAPTIC AID BUILD GUIDE
+================================================================
+
+1. PARTS LIST
+-------------
+- 1x Arduino Uno / Nano / Mega
+- 2x HC-SR04 Ultrasonic Sensors (Left & Right coverage)
+- 2x Coin Vibration Motors (with NPN transistors/diodes recommended)
+- 2x LEDs (Power Indicator + Obstacle Alert) + 2x 220 Ohm resistors
+- 5V Power Bank or 9V Battery
+
+2. WIRING PIN MAP
+-----------------
+  Pin A0  -> Ultrasonic 1 TRIG
+  Pin A1  -> Ultrasonic 1 ECHO
+  Pin A3  -> Ultrasonic 2 TRIG
+  Pin A2  -> Ultrasonic 2 ECHO
+  Pin 11  -> Vibration Motor 1
+  Pin 12  -> Vibration Motor 2
+  Pin 3   -> Power Indicator LED (+)
+  Pin 4   -> Obstacle Alert LED (+)
+
+3. UPLOAD & USAGE
+-----------------
+1. No external libraries required.
+2. Select your Arduino board and COM port, then click Upload.
+3. Any obstacle within 87 cm triggers the corresponding side's
+   vibration motor and lights the obstacle alert LED.
